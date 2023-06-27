@@ -4,7 +4,14 @@
   * [Articles](Articles)
   * [Guidelines](Guidelines)
   * [Data Models](Data-Models)
-* [Caboodle](Caboodle)
+<details>
+  <summary>Caboodle</summary>
+
+  * [Articles](Articles)
+  * [Guidelines](Guidelines)
+  * [Data Models](Data-Models)
+</details>
+
 * [Collaborators](https://github.com/MightySuperShazam/WizardWiki/wiki/Collaborators)
 * [Data Catalog](Data-Catalog)
 * [Data Science](Data-Science)
