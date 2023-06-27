@@ -2,7 +2,7 @@
 * [Chronicles](Chronicles)
 * [Clarity](Clarity)
 * [Caboodle](Caboodle)
-* [Collaborators](Collaborators)
+* [Collaborators](https://github.com/MightySuperShazam/WizardWiki/wiki/Collaborators)
 * [Data Catalog](Data-Catalog)
 * [Data Science](Data-Science)
 * [ETL](ETL)
